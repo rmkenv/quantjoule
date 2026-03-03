@@ -1,0 +1,7 @@
+{
+  "name": "QauntJoule",
+  "description": "An advanced energy consumption forecasting application utilizing Gemini AI to analyze trends and predict future natural gas, electricity, and oil usage based on Heating and Cooling Degree Days.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
